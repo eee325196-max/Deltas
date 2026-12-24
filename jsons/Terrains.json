@@ -105,9 +105,9 @@
 			"Occurs at temperature between [0.5] and [0.6] and humidity between [0.5] and [0.7]",
 			"[+1] to Fertility for Map Generation",
 			"A Region is formed with at least [25]% [Desert] tiles, with priority [4]",
+			"Becomes [Delta] when adjacent to [Coast] <in [River] tiles> <with [3] to [6] neighboring [{Land} {River}] tiles>",
 			"Becomes [Flood plains] when adjacent to [River]",
 			"Considered [Undesirable] when determining start locations <in all except [Desert] Regions>",
-			"Becomes [Delta] when adjacent to [Coast] <in [River] tiles> <with [3] to [6] neighboring [{Land} {River}] tiles>",
 			"Every [13] tiles with this terrain will receive a major deposit of a strategic resource."]
 	},
 	{
